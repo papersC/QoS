@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the accompanying paper."
+title: "HQ-DMVS: QoS-Aware Disjoint Multipath Video Streaming for Healthcare IoT"
+authors:
+  - family-names: Ababneh
+    given-names: Nedal
+  - family-names: Almi'ani
+    given-names: Khaled
+year: 2025
+license: MIT
+repository-code: "https://github.com/papersC/QoS"

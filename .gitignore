@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+data/raw/*.csv
+results/figures/*.pdf
+results/figures/*.png
+*.log
+.DS_Store
+.idea/
+.vscode/
